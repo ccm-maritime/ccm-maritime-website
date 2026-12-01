@@ -6,6 +6,11 @@
 <title>CCM Maritime — Vessel inspections and maritime audits</title>
 <meta name="description" content="Vessel condition assessments, ISM / ISPS / MLC audits and Flag &amp; PSC readiness by a Master Mariner, based in Constanța, Romania.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230E2A47'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23F7F5F0' stroke-width='4'/%3E%3Cpath d='M6 32h52' stroke='%23B8863B' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://www.ccm-maritime.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.ccm-maritime.com/">
+<meta property="og:title" content="CCM Maritime — Vessel inspections and maritime audits">
+<meta property="og:description" content="Vessel condition assessments, ISM / ISPS / MLC audits and Flag &amp; PSC readiness by a Master Mariner, based in Constanța, Romania.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -58,12 +63,12 @@ a{color:#8A6224}a:hover{color:#0E2A47}
 <div style="max-width: 1200px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 2px; flex: 0 0 auto">
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #FFFFFF; background: #0E2A47; padding: 6px 10px; border-radius: 3px">PSC UPDATES</span>
-<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #5A6B7D">as of 28 Nov 2026</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #5A6B7D">as of 1 Dec 2026</span>
 </div>
 
 <a href="https://parismou.org/2026/08/concentrated-inspection-campaign-cargo-securing" target="_blank" rel="noopener noreferrer" style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 4px; min-height: 44px; text-decoration: none; color: #0E2A47">
-<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #8A6224">CIC 2026 · 1 SEP – 30 NOV</span>
-<span style="font-size: 15px; line-height: 1.45; font-weight: 500">Cargo securing of cargo units and CTUs — Paris, Tokyo and Black Sea MoU</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #8A6224">CIC 2026 · CLOSED 30 NOV</span>
+<span style="font-size: 15px; line-height: 1.45; font-weight: 500">Cargo securing of cargo units and CTUs — campaign closed; results to be published by the MoUs</span>
 </a>
 
 <a href="https://bsmou.org/downloads/press-releases/PSCC26-Press%20Release.pdf" target="_blank" rel="noopener noreferrer" style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 4px; min-height: 44px; text-decoration: none; color: #0E2A47">
@@ -622,7 +627,7 @@ a{color:#8A6224}a:hover{color:#0E2A47}
 <div style="border-top: 1px solid #223F5E">
 <div style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: 13px; color: #9FB1C4">
 <span>CRIȘAN COSMIN-MIHAI ÎNTREPRINDERE INDIVIDUALĂ · VAT RO55529603 · Constanța County, Romania</span>
-<span>© 2026 CCM Maritime · <a href="https://www.ccm-maritime.com" style="color: #9FB1C4">www.ccm-maritime.com</a></span>
+<span>© <span id="yr">2026</span> CCM Maritime · <a href="https://www.ccm-maritime.com" style="color: #9FB1C4">www.ccm-maritime.com</a></span>
 </div>
 </div>
 </section>
@@ -654,6 +659,7 @@ document.addEventListener('click',function(e){
 });
 document.addEventListener('input',update); document.addEventListener('change',update);
 var form=document.getElementById('request-form'); if(form) form.addEventListener('submit',function(e){e.preventDefault()});
+var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
 if(location.hash==='#booking'){show('formOpen',true);update();}
 })();</script>
 </body>
